@@ -11,7 +11,7 @@
         version="<version>",
         description="<Short description of the package>",
         long_description=open("README.rst").read(),
-        license="MIT",
+        license="Apache License 2.0",
         author="ANSYS, Inc.",
         author_email="pyansys.core@ansys.com",
         maintainer="PyAnsys developers",
@@ -19,7 +19,7 @@
         classifiers=[
             "Development Status :: 4 - Beta",
             "Programming Language :: Python :: 3",
-            "License :: OSI Approved :: MIT License",
+            "License :: OSI Approved :: Apache Software License",
             "Operating System :: OS Independent",
         ],
         url="<https://github.com/ansys/py<product>-<library>",

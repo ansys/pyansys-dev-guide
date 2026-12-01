@@ -258,15 +258,20 @@ The ``LICENSE`` file
 --------------------
 
 The ``LICENSE`` file provides the legal framework for the software. PyAnsys projects
-must use the `MIT License`_. Here is the template:
+must use the `Apache License 2.0`_. Here is the template:
 
-.. include:: code/license_mit_code.rst
+.. include:: code/license_apache_code.rst
 
 .. caution::
 
    Just because a software does not ship with a ``LICENSE`` file, it does not mean
    it is free or open source. If you need to use unlicensed software, contact
    its development team so that they can provide you with the correct license.
+
+.. note::
+
+   Some of the older PyAnsys projects still use the MIT License. Newer projects 
+   should use the Apache License 2.0.
 
 The ``README`` file
 --------------------
