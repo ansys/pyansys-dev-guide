@@ -232,5 +232,5 @@ To resolve the error, you must open the indicated test file and edit the message
 string in it to match the message string in the PY file.
 
 .. todo::
-  Find a test failure due to a message string mismatch to possible include an
-  example and ensure the the information provided in this topic is correct.
+  Find a test failure caused by a message string mismatch to include as an
+  example, and ensure the information provided in this topic is correct.
