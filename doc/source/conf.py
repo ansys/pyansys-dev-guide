@@ -196,6 +196,7 @@ autosectionlabel_maxdepth = 4
 suppress_warnings = ["autosectionlabel.*"]
 
 # Generate the LaTeX preamble
+sd_fontawesome_latex = "fontawesome5"
 latex_additional_files = [watermark, ansys_logo_white, ansys_logo_white_cropped]
 latex_elements = {"preamble": generate_preamble(html_title)}
 

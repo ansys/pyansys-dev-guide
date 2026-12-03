@@ -54,7 +54,7 @@ jobs:
           python-version: ${{ env.MAIN_PYTHON_VERSION }}
           use-python-cache: false
           skip-install: true
-          dependencies: 'texlive-latex-extra latexmk nodejs npm'
+          dependencies: 'texlive-latex-extra texlive-fonts-extra latexmk nodejs npm'
 
   doc-deploy-pr:
     name: "Deploy PR documentation"

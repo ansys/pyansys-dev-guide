@@ -10,14 +10,14 @@ and app APIs.
 
 .. grid:: 3
 
-    .. grid-item-card:: :fas:`fa-regular fa-screwdriver-wrench` Environment setup
+    .. grid-item-card:: :fas:`tools` Environment setup
       :link: setting-up
       :link-type: doc
       :padding: 2 2 2 2
 
       How to configure your Python environment before contributing to a PyAnsys project.
 
-    .. grid-item-card:: :fas:`fa-solid fa-people-group` Contributing
+    .. grid-item-card:: :fas:`users` Contributing
       :link: contributing
       :link-type: doc
       :padding: 2 2 2 2
@@ -28,35 +28,35 @@ and app APIs.
 
 .. grid:: 3
 
-    .. grid-item-card:: :fas:`fa-solid fa-code-compare` Python versions
+    .. grid-item-card:: :fas:`code-branch` Python versions
       :link: supporting-python-versions
       :link-type: doc
       :padding: 2 2 2 2
 
       How to define which Python versions your library supports and configure CI accordingly.
 
-    .. grid-item-card:: :fas:`fa-solid fa-box-open` Packaging
+    .. grid-item-card:: :fas:`box-open` Packaging
       :link: packaging
       :link-type: doc
       :padding: 2 2 2 2
 
       How to package and distribute a PyAnsys library for end users.
 
-    .. grid-item-card:: :fas:`fa-solid fa-cubes` gRPC API packages
+    .. grid-item-card:: :fas:`cubes` gRPC API packages
       :link: grpc-api-packages
       :link-type: doc
       :padding: 2 2 2 2
 
       How to structure gRPC API packages following PyAnsys conventions.
 
-    .. grid-item-card:: :fas:`fa-solid fa-bars-staggered` Logging
+    .. grid-item-card:: :fas:`stream` Logging
       :link: logging
       :link-type: doc
       :padding: 2 2 2 2
 
       How to add structured logging to a PyAnsys library.
 
-    .. grid-item-card:: :fas:`fa-solid fa-file` Documenting
+    .. grid-item-card:: :fas:`file` Documenting
       :link: documenting
       :link-type: doc
       :padding: 2 2 2 2
@@ -67,14 +67,14 @@ and app APIs.
 
 .. grid:: 3
 
-    .. grid-item-card:: :fas:`fa-solid fa-flask-vial` Testing
+    .. grid-item-card:: :fas:`flask` Testing
       :link: testing
       :link-type: doc
       :padding: 2 2 2 2
 
       How to write unit and integration tests and measure code coverage.
 
-    .. grid-item-card:: :fas:`fa-solid fa-code-merge` Continuous integration
+    .. grid-item-card:: :fas:`code-branch` Continuous integration
       :link: continuous-integration
       :link-type: doc
       :padding: 2 2 2 2
@@ -85,28 +85,28 @@ and app APIs.
 
 .. grid:: 3
 
-    .. grid-item-card:: :fas:`fa-solid fa-umbrella` Repository protection
+    .. grid-item-card:: :fas:`umbrella` Repository protection
       :link: repository-protection
       :link-type: doc
       :padding: 2 2 2 2
 
       How to secure branches, tags, and secrets in your GitHub repository.
 
-    .. grid-item-card:: :fas:`fa-solid fa-shield-halved` Vulnerabilities
+    .. grid-item-card:: :fas:`shield-alt` Vulnerabilities
       :link: vulnerabilities
       :link-type: doc
       :padding: 2 2 2 2
 
       How to find and fix security vulnerabilities in a PyAnsys package.
 
-    .. grid-item-card:: :fas:`fa-solid fa-circle-nodes` Product compatibility
+    .. grid-item-card:: :fas:`project-diagram` Product compatibility
       :link: compatibility
       :link-type: doc
       :padding: 2 2 2 2
 
       How to manage compatibility across different Ansys product versions.
 
-    .. grid-item-card:: :fas:`fa-solid fa-bug` Deprecating a library
+    .. grid-item-card:: :fas:`bug` Deprecating a library
       :link: deprecating
       :link-type: doc
       :padding: 2 2 2 2
@@ -117,14 +117,14 @@ and app APIs.
 
 .. grid:: 3
 
-    .. grid-item-card:: :fas:`fa-solid fa-server` DNS configuration
+    .. grid-item-card:: :fas:`server` DNS configuration
       :link: dns-configuration
       :link-type: doc
       :padding: 2 2 2 2
 
       How to set up the documentation domain for your PyAnsys library.
 
-    .. grid-item-card:: :fas:`fa-solid fa-upload` Releasing and publishing
+    .. grid-item-card:: :fas:`upload` Releasing and publishing
       :link: releasing
       :link-type: doc
       :padding: 2 2 2 2
