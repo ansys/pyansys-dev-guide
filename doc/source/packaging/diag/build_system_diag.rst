@@ -1,4 +1,5 @@
 .. _build system diag:
+.. vale off
 .. mermaid::
    :caption: Maintainers use the build system to create artifacts.
    :alt: Maintainers use the build system to create artifacts.
@@ -60,3 +61,4 @@
      linkStyle 2 fill:none,color:black,stroke:black;
      linkStyle 3 fill:none,color:black,stroke:black;
      linkStyle 4 fill:none,color:white,stroke:white;
+.. vale on

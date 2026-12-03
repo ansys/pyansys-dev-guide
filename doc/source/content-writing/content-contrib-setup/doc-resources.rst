@@ -28,7 +28,7 @@ and format PyAnsys documentation content correctly in various types of source fi
 - `numpydoc Style guide <numpydoc_style_guide_>`_: Provides the syntax and best practices for
   writing docstrings in PY files when the ``numpydoc`` extension for Sphinx is used. Docstrings
   describe Python modules, functions, classes, and methods. This guide's overview also provides
-  links to standard Python code conventions, additional PEPs (Python Enhancement Proposals) related
+  links to standard Python code conventions, additional Python Enhancement Proposals related
   to the documentation of code, and common code style checkers.
 - `PEP 8 - Style Guide for Python Code <PEP8_>`_: Provides guidance on the Python coding
   style that PyAnsys libraries use.
@@ -93,7 +93,7 @@ building of PyAnsys documentation.
 - `Vale`_: Provides for checking RST and MD files for consistent
   style and voice.
 - `Visual Studio Code <VSC_>`_: Provides a lightweight but powerful source
-  code editor that runs on your desktop and is available for WIndows , macOS, and Linux.
+  code editor that runs on your desktop and is available for Windows, macOS, and Linux.
 
 .. note::
 

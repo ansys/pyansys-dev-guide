@@ -255,7 +255,7 @@ supply responses to several types of questions:
       team checked your project for readiness?
     * Did you tell ACE and your Business Unit lead that you are ready for release?
     * Is there something public that already has the same name as your project?
-    * Did you get PMM signoff?
+    * Did the PMM team approve the release?
     * Did you ask the DevEco team to update links from the Developer Portal to your
       new OSS project?
     * Did you let the PMM team know that your library is nearing release?

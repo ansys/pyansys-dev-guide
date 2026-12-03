@@ -71,7 +71,7 @@ To run pre-commit locally:
    repository's root directory.
 
    - To have ``codespell`` ignore words that you place in a TXT file named :file:`ignore_words.txt`
-     in the repositority's root directory, add this argument to the ``codespell`` hook::
+     in the repository's root directory, add this argument to the ``codespell`` hook::
 
       hooks:
       - id: codespell
