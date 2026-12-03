@@ -12,6 +12,7 @@ from ansys_sphinx_theme import (
     watermark,
 )
 from ansys_sphinx_theme.latex import generate_preamble
+from markupsafe import Markup
 import pyvista
 from sphinx_gallery.sorting import FileNameSortKey
 
@@ -195,9 +196,14 @@ autosectionlabel_maxdepth = 4
 # gets fully implemented.
 suppress_warnings = ["autosectionlabel.*"]
 
-# Generate the LaTeX preamble
+# The title is trusted LaTeX text; prevent HTML escaping by the theme's template.
+sd_fontawesome_latex = "fontawesome5"
 latex_additional_files = [watermark, ansys_logo_white, ansys_logo_white_cropped]
-latex_elements = {"preamble": generate_preamble(html_title)}
+latex_elements = {
+    "preamble": generate_preamble(Markup(html_title)),
+    # Match the package used by sphinx-design, even when newer versions are installed.
+    "sphinxsetup": "iconpackage=fontawesome5",
+}
 
 # Linkcheck configuration
 linkcheck_ignore = [

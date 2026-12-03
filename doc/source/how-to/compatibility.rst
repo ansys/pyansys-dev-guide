@@ -8,7 +8,7 @@ forward-compatibility issues. Here are examples of two common issues:
   that are not available in previous server versions. This causes backward
   incompatibility issues.
 * New server versions have suppressed support for certain operations after a
-  a given version. This causes forward incompatibility issues.
+  given version. This causes forward incompatibility issues.
 
 Although there are different ways to handle these issues, some PyAnsys libraries,
 such as `PyMAPDL`_ and `PyDPF-Core <https://github.com/ansys/pydpf-core>`_, handle them in

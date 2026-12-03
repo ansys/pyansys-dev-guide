@@ -50,7 +50,7 @@ particular PyAnsys library.
    code as pull requests. Do not push to the ``main`` branch of the repository.
 
 #. **Add source:** Add your source files to
-   ``ansys/<product>/<library>`` or create them.  Also add unit tests to the
+   ``ansys/<product>/<library>`` or create them. Also add unit tests to the
    ``tests`` directory, following the `pytest`_ convention. Be sure to maintain
    sufficient coverage when adding to your library. See the `pytest-cov`_ documentation.
 

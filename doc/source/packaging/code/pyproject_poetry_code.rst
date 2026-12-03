@@ -9,7 +9,7 @@
     name = "Py<Product> <Library>"
     version = "<version>"
     description = "A Python wrapper for <Product> <Library>"
-    license = "MIT"
+    license = "Apache License 2.0"
     authors = ["ANSYS, Inc. <pyansys.core@ansys.com>"]
     maintainers = ["PyAnsys developers <pyansys.maintainers@ansys.com>"]
     readme = "README.rst"
@@ -17,7 +17,7 @@
     classifiers = [
         "Development Status :: 4 - Beta",
         "Programming Language :: Python :: 3",
-        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: Apache Software License",
         "Operating System :: OS Independent",
     ]
     packages = [

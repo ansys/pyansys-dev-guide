@@ -90,8 +90,8 @@ The goal of the ``add-license-headers`` pre-commit hook is to add and update lic
 for files with `REUSE <https://reuse.software/>`_ software. By default, the hook runs on
 PROTO files in any directory and on Python files in the ``src``, ``examples``, and ``tests`` directories.
 
-You can find in the ``ansys/pre-commit-hooks`` repository, the `MIT.txt
-<https://github.com/ansys/pre-commit-hooks/blob/main/src/ansys/pre_commit_hooks/assets/LICENSES/MIT.txt>`_ file
+You can find in the ``ansys/pre-commit-hooks`` repository, the `Apache-2.0.txt
+<https://github.com/ansys/pre-commit-hooks/blob/main/src/ansys/pre_commit_hooks/assets/LICENSES/Apache-2.0.txt>`_ file
 that is added to files.
 
 For information on customizing the hook, in this same repository, see the

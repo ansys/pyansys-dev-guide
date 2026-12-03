@@ -12,14 +12,14 @@ Use this page as the entry point for documentation maintenance workflows.
 
 .. grid:: 2
 
-    .. grid-item-card:: :fas:`fa-solid fa-code` Documentation for developers
+    .. grid-item-card:: :fas:`code` Documentation for developers
       :link: ../doc-style/index
       :link-type: doc
       :padding: 2 2 2 2
 
       Standards, API doc quality rules, and documentation style guidance.
 
-    .. grid-item-card:: :fas:`fa-solid fa-pen-nib` Documentation for documentarians
+    .. grid-item-card:: :fas:`pen-nib` Documentation for documentarians
       :link: ../content-writing/index
       :link-type: doc
       :padding: 2 2 2 2
@@ -520,6 +520,9 @@ And then run
 
 Build PDF documentation
 ~~~~~~~~~~~~~~~~~~~~~~~
+
+This guide uses Font Awesome icons in PDF output. For local builds, install the
+``fontawesome5`` LaTeX package, provided by ``texlive-fonts-extra`` on Ubuntu.
 
 To build PDF documentation locally, you must add the following rules to
 the ``Makefile`` and ``make.bat`` files:

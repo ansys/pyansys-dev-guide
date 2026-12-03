@@ -182,6 +182,7 @@
 .. _pytest: https://docs.pytest.org/en/stable/
 .. _pytest-cov: https://pytest-cov.readthedocs.io/en/latest/
 .. _MIT License: https://opensource.org/licenses/MIT
+.. _Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0.txt
 .. _PEP 8: https://www.python.org/dev/peps/pep-0008/
 .. _PEP8: https://peps.python.org/pep-0008/#introduction
 .. _PEP 20: https://peps.python.org/pep-0020/
