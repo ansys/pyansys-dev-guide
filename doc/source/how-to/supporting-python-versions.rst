@@ -3,8 +3,8 @@ Python versions
 
 .. admonition:: Table of supported Python versions
 
-The table of python supported versions is available in the `supported Python versions
-<https://docs.pyansys.com/version/dev/getting-started/prerequisites.html#supported-python-versions>`_ section of the PyAnsys documentation.
+  The table of python supported versions is available in the `supported Python versions
+  <https://docs.pyansys.com/version/dev/getting-started/prerequisites.html#supported-python-versions>`_ section of the PyAnsys documentation.
 
 
 Like other programming languages, Python evolves with time. New
