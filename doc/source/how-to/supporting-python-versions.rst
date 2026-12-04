@@ -7,25 +7,8 @@ more information, see `Status of Python versions
 <https://devguide.python.org/versions/#versions>`_ in the *Python
 Developer's Guide*.
 
-+-------------+----------------+-----------------+---------------------------+------------+
-| **Version** | **PEP**        | **Released**    | **Security support ends** | **Status** |
-+-------------+----------------+-----------------+---------------------------+------------+
-| 3.15        | `PEP 790`_     | October 9, 2026 |    Oct 2031               | Stable     |
-+-------------+----------------+-----------------+---------------------------+------------+
-| 3.14        | `PEP 745`_     | October 7, 2025 |    Oct 2030               | Stable     |
-+-------------+----------------+-----------------+---------------------------+------------+
-| 3.13        | `PEP 719`_     | October 7, 2024 |    Oct 2029               | Stable     |
-+-------------+----------------+-----------------+---------------------------+------------+
-| 3.12        | `PEP 693`_     | October 2, 2023 |    Oct 2028               | Stable     |
-+-------------+----------------+-----------------+---------------------------+------------+
-| 3.11        | `PEP 664`_     | October 3, 2022 |    Oct 2027               | Stable     |
-+-------------+----------------+-----------------+---------------------------+------------+
-
-.. _PEP 745: https://peps.python.org/pep-0790/
-.. _PEP 745: https://peps.python.org/pep-0745/
-.. _PEP 719: https://peps.python.org/pep-0719/
-.. _PEP 693: https://peps.python.org/pep-0693/
-.. _PEP 664: https://peps.python.org/pep-0664/
+The table of python supported versions is available in the `supported Python versions
+<https://docs.pyansys.com/version/dev/getting-started/prerequisites.html#supported-python-versions>`_ section of the PyAnsys documentation.
 
 .. admonition:: Consider supporting stable Python versions.
 
@@ -40,29 +23,26 @@ Python earlier than their end of life (EOL) as outlined in `NEP 29
 You can still install an older version from PyPI using `pip`_ as
 your package manager. When ``pip`` is used, it installs the most recent
 version of the library that supports your version of Python. You
-can enforce a minimum-required Python version within the ``setup.py`` file with
+can enforce a minimum-required Python version within the ``pyproject.toml`` file with
 this code:
 
 .. code:: python
 
-    from setuptools import setup
-
+    [project]
+    name = "my_package_name"
+    requires-python = ">=3.12,<4"
     [...]
-
-    setup(name="my_package_name", python_requires=">3.10", [...])
 
 
 This helps ``pip`` to know which versions of your library
-support which versions of Python. You can also impose an upper limit if you're
-sure you don't support certain versions of Python. For example, if you only
-support Python 3.11 through 3.15, your command would look like this: ``python_requires='>=3.10, <3.15'``.
+support which versions of Python.
 
 Verify Python support
 ---------------------
 
 The best way to validate whether a Python library supports a version of Python
 is by :ref:`continuous_integration`. An example GitHub workflow testing Python
-3.10 through Python 3.14 on Windows and Linux would start like this:
+3.11 through Python 3.15 on Windows and Linux would start like this:
 
 .. code-block:: yaml
    :linenos:
@@ -80,6 +60,6 @@ is by :ref:`continuous_integration`. An example GitHub workflow testing Python
          - name: "Run tests using pytest"
            run: ansys/actions/test-pytest@v8
            with:
-             python-version: ${{ matrix.os }}
+             python-version: ${{ matrix.python-version }}
 
 The workflow would then list the tests to run.
