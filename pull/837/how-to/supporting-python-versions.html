@@ -586,19 +586,15 @@
                   
   <section id="python-versions">
 <h1>Python versions<a class="headerlink" href="#python-versions" title="Link to this heading">#</a></h1>
+<div class="admonition-table-of-supported-python-versions admonition">
+<p class="admonition-title">Table of supported Python versions</p>
+<p>The table of python supported versions is available in the <a class="reference external" href="https://docs.pyansys.com/version/dev/getting-started/prerequisites.html#supported-python-versions">supported Python versions</a> section of the PyAnsys documentation.</p>
+</div>
 <p>Like other programming languages, Python evolves with time. New
 features get added to the language, and other features get deprecated. For
 more information, see <a class="reference external" href="https://devguide.python.org/versions/#versions">Status of Python versions</a> in the <em>Python
 Developer’s Guide</em>.</p>
-<p>The table of python supported versions is available in the <a class="reference external" href="https://docs.pyansys.com/version/dev/getting-started/prerequisites.html#supported-python-versions">supported Python versions</a> section of the PyAnsys documentation.</p>
-<div class="admonition-consider-supporting-stable-python-versions admonition">
-<p class="admonition-title">Consider supporting stable Python versions.</p>
-<p>Python versions labeled as <code class="docutils literal notranslate"><span class="pre">stable</span></code> receive only security
-fixes. Versions labeled as <code class="docutils literal notranslate"><span class="pre">dev</span></code> are still receiving bug fixes.</p>
-</div>
-<p>Expect stable versions to be the most commonly used Python versions. Some
-packages like <a class="reference external" href="https://numpy.org/">NumPy</a> drop support for older versions of
-Python earlier than their end of life (EOL) as outlined in <a class="reference external" href="https://numpy.org/neps/nep-0029-deprecation_policy.html#support-table">NEP 29</a>.</p>
+<p>Stable python versions in PyAnsys ecosystem follow <a class="reference external" href="https://scientific-python.org/specs/spec-0000/">SPEC-0</a>.</p>
 <p>You can still install an older version from PyPI using <a class="reference external" href="https://pypi.org/project/pip/">pip</a> as
 your package manager. When <code class="docutils literal notranslate"><span class="pre">pip</span></code> is used, it installs the most recent
 version of the library that supports your version of Python. You
@@ -616,7 +612,7 @@ support which versions of Python.</p>
 <h2>Verify Python support<a class="headerlink" href="#verify-python-support" title="Link to this heading">#</a></h2>
 <p>The best way to validate whether a Python library supports a version of Python
 is by <a class="reference internal" href="continuous-integration.html#continuous-integration"><span class="std std-ref">Continuous integration</span></a>. An example GitHub workflow testing Python
-3.11 through Python 3.15 on Windows and Linux would start like this:</p>
+3.12 through Python 3.15 on Windows and Linux would start like this:</p>
 <div class="highlight-yaml notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="nt">jobs</span><span class="p">:</span>
 <span class="linenos"> 2</span><span class="w">  </span><span class="nt">tests</span><span class="p">:</span>
 <span class="linenos"> 3</span><span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="s">"Tests"</span>
@@ -624,7 +620,7 @@ is by <a class="reference internal" href="continuous-integration.html#continuous
 <span class="linenos"> 5</span><span class="w">    </span><span class="nt">strategy</span><span class="p">:</span>
 <span class="linenos"> 6</span><span class="w">      </span><span class="nt">matrix</span><span class="p">:</span>
 <span class="linenos"> 7</span><span class="w">        </span><span class="nt">os</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">windows-latest</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">ubuntu-latest</span><span class="p p-Indicator">]</span>
-<span class="hll"><span class="linenos"> 8</span><span class="w">        </span><span class="nt">python-version</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">'3.11'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'3.12'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'3.13'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'3.14'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'3.15'</span><span class="p p-Indicator">]</span>
+<span class="hll"><span class="linenos"> 8</span><span class="w">        </span><span class="nt">python-version</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">'3.12'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'3.13'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'3.14'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'3.15'</span><span class="p p-Indicator">]</span>
 </span><span class="linenos"> 9</span><span class="w">    </span><span class="nt">steps</span><span class="p">:</span>
 <span class="linenos">10</span><span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="s">"Run</span><span class="nv"> </span><span class="s">tests</span><span class="nv"> </span><span class="s">using</span><span class="nv"> </span><span class="s">pytest"</span>
 <span class="linenos">11</span><span class="w">        </span><span class="nt">run</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ansys/actions/test-pytest@v8</span>
