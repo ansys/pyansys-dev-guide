@@ -28,7 +28,7 @@ this code:
 
     [project]
     name = "my_package_name"
-    requires - python = ">=3.12,<4"
+    requires - python = ">=3.11,<4"
     [...]
 
 
@@ -53,7 +53,7 @@ is by :ref:`continuous_integration`. An example GitHub workflow testing Python
        strategy:
          matrix:
            os: [windows-latest, ubuntu-latest]
-           python-version: ['3.12', '3.13', '3.14', '3.15']
+           python-version: ['3.11', '3.12', '3.13', '3.14', '3.15']
        steps:
          - name: "Run tests using pytest"
            run: ansys/actions/test-pytest@v8

@@ -602,7 +602,7 @@ can enforce a minimum-required Python version within the <code class="docutils l
 this code:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="p">[</span><span class="n">project</span><span class="p">]</span>
 <span class="n">name</span> <span class="o">=</span> <span class="s2">"my_package_name"</span>
-<span class="n">requires</span> <span class="o">-</span> <span class="n">python</span> <span class="o">=</span> <span class="s2">"&gt;=3.12,&lt;4"</span>
+<span class="n">requires</span> <span class="o">-</span> <span class="n">python</span> <span class="o">=</span> <span class="s2">"&gt;=3.11,&lt;4"</span>
 <span class="p">[</span><span class="o">...</span><span class="p">]</span>
 </pre></div>
 </div>
@@ -620,7 +620,7 @@ is by <a class="reference internal" href="continuous-integration.html#continuous
 <span class="linenos"> 5</span><span class="w">    </span><span class="nt">strategy</span><span class="p">:</span>
 <span class="linenos"> 6</span><span class="w">      </span><span class="nt">matrix</span><span class="p">:</span>
 <span class="linenos"> 7</span><span class="w">        </span><span class="nt">os</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">windows-latest</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">ubuntu-latest</span><span class="p p-Indicator">]</span>
-<span class="hll"><span class="linenos"> 8</span><span class="w">        </span><span class="nt">python-version</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">'3.12'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'3.13'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'3.14'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'3.15'</span><span class="p p-Indicator">]</span>
+<span class="hll"><span class="linenos"> 8</span><span class="w">        </span><span class="nt">python-version</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="s">'3.11'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'3.12'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'3.13'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'3.14'</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="s">'3.15'</span><span class="p p-Indicator">]</span>
 </span><span class="linenos"> 9</span><span class="w">    </span><span class="nt">steps</span><span class="p">:</span>
 <span class="linenos">10</span><span class="w">      </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="s">"Run</span><span class="nv"> </span><span class="s">tests</span><span class="nv"> </span><span class="s">using</span><span class="nv"> </span><span class="s">pytest"</span>
 <span class="linenos">11</span><span class="w">        </span><span class="nt">run</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ansys/actions/test-pytest@v8</span>
