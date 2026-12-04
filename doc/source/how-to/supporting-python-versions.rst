@@ -1,24 +1,21 @@
 Python versions
 ===============
 
+.. admonition:: Table of supported Python versions
+The table of python supported versions is available in the `supported Python versions
+<https://docs.pyansys.com/version/dev/getting-started/prerequisites.html#supported-python-versions>`_ section of the PyAnsys documentation.
+
+
 Like other programming languages, Python evolves with time. New
 features get added to the language, and other features get deprecated. For
 more information, see `Status of Python versions
 <https://devguide.python.org/versions/#versions>`_ in the *Python
 Developer's Guide*.
 
-The table of python supported versions is available in the `supported Python versions
-<https://docs.pyansys.com/version/dev/getting-started/prerequisites.html#supported-python-versions>`_ section of the PyAnsys documentation.
 
-.. admonition:: Consider supporting stable Python versions.
+Stable python versions in PyAnsys ecosystem follow `SPEC-0
+<https://scientific-python.org/specs/spec-0000/>`_.
 
-   Python versions labeled as ``stable`` receive only security
-   fixes. Versions labeled as ``dev`` are still receiving bug fixes.
-
-Expect stable versions to be the most commonly used Python versions. Some
-packages like `NumPy`_ drop support for older versions of
-Python earlier than their end of life (EOL) as outlined in `NEP 29
-<https://numpy.org/neps/nep-0029-deprecation_policy.html#support-table>`_.
 
 You can still install an older version from PyPI using `pip`_ as
 your package manager. When ``pip`` is used, it installs the most recent
@@ -42,7 +39,7 @@ Verify Python support
 
 The best way to validate whether a Python library supports a version of Python
 is by :ref:`continuous_integration`. An example GitHub workflow testing Python
-3.11 through Python 3.15 on Windows and Linux would start like this:
+3.12 through Python 3.15 on Windows and Linux would start like this:
 
 .. code-block:: yaml
    :linenos:
@@ -55,7 +52,7 @@ is by :ref:`continuous_integration`. An example GitHub workflow testing Python
        strategy:
          matrix:
            os: [windows-latest, ubuntu-latest]
-           python-version: ['3.11', '3.12', '3.13', '3.14', '3.15']
+           python-version: ['3.12', '3.13', '3.14', '3.15']
        steps:
          - name: "Run tests using pytest"
            run: ansys/actions/test-pytest@v8
