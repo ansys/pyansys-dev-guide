@@ -28,7 +28,7 @@ this code:
 
     [project]
     name = "my_package_name"
-    requires-python = ">=3.12,<4"
+    requires - python = ">=3.12,<4"
     [...]
 
 
